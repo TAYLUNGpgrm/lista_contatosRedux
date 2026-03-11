@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react' // Importamos o React aqui
+import React, { useEffect, useState } from 'react'
 import { useDispatch } from 'react-redux'
 import * as S from './styles'
 import { remover, editar } from '../../store/contacts'

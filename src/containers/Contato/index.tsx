@@ -1,7 +1,7 @@
 import { useSelector } from 'react-redux'
-import Contato from '../../components/Contato' // Subindo dois níveis para achar components
-import { RootState } from '../../store' // Subindo dois níveis para achar store
-import { Contato as ContatoModel } from '../../models/Contato' // Importando o tipo para o map
+import Contato from '../../components/Contato'
+import { RootState } from '../../store'
+import { Contato as ContatoModel } from '../../models/Contato'
 import * as S from './styles'
 
 const ListaDeContatos = () => {

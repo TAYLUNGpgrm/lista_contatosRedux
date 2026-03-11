@@ -15,18 +15,18 @@ const Formulario = () => {
 
     dispatch(
       adicionar({
+        id: Math.floor(Math.random() * 1000),
         nome,
         email,
         telefone,
-        id: Math.floor(Math.random() * 1000),
       }),
     )
 
-    // Limpa os campos após o cadastro
     setNome('')
     setEmail('')
     setTelefone('')
   }
+
   return (
     <S.MainContainer>
       <h2>Novo Contato</h2>
@@ -38,7 +38,20 @@ const Formulario = () => {
           placeholder="Nome Completo"
           required
         />
-        {/* ... outros campos ... */}
+        <S.Campo
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          type="email"
+          placeholder="E-mail"
+          required
+        />
+        <S.Campo
+          value={telefone}
+          onChange={(e) => setTelefone(e.target.value)}
+          type="tel"
+          placeholder="Telefone"
+          required
+        />
         <S.BotaoSalvar type="submit">Cadastrar</S.BotaoSalvar>
       </S.Form>
     </S.MainContainer>
